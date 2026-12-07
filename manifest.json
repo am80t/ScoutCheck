@@ -1,0 +1,32 @@
+{
+  "name": "ScoutCheck \u2014 Scouting America Rank & Merit Badge Checklists",
+  "short_name": "ScoutCheck",
+  "description": "Standalone interactive Scouting America rank advancement and merit badge mandatory requirement checklists.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#14532d",
+  "theme_color": "#14532d",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
